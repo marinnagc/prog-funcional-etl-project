@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+
+# Generated ETL outputs
+output/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+Desktop.ini
